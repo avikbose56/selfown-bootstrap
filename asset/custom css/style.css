@@ -1,0 +1,287 @@
+:root
+{
+  --primary-color: #00bcd4;
+}
+body {
+  font-family: "Inter", sans-serif;
+  color: #0f172a;
+  position: relative;
+  overflow-x: hidden;
+  margin: 0px;
+  padding: 0px;
+}
+
+.hero img {
+  max-width: 100%;
+  border-radius: 12px;
+  top: 0px;
+  margin-top: -100px;
+  height: 600px;
+}
+
+.navbar {
+  padding: 20px 0;
+}
+
+.hero {
+  background-color: #fef6f1;
+  padding: 100px 0;
+  height: 100vh;
+  top: 0px;
+  width: 100%;
+  border-radius: 0% 0% 40% 40%;
+}
+
+.hero h1 {
+  font-weight: 700;
+  font-size: 48px;
+}
+
+.hero p {
+  color: #64748b;
+  margin: 20px 0;
+}
+
+.btn > .btn-primary {
+  background: #2563eb;
+  border: 1px solid;
+  padding: 12px 28px;
+  border-radius: 8px;
+}
+
+.personal-title {
+  color: #ff9800;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.text-muted {
+  font-size: 24px;
+  text-decoration: dimgray;
+}
+
+.social-icons > a {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #6c63ff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c63ff;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.hire-btn
+{
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  border-color: rgba(0 188 212 / 30%) !important;
+}
+.hire-btn::hover
+
+.main-details > .label {
+  background: #337ab7;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+.main-details {
+  margin-top: -150px;
+  margin-left: 800px;
+  position: absolute;
+}
+
+.skill-box {
+  box-shadow: 0 2px 6px rgba(20, 18, 18, 0.08);
+  border: 1px black;
+  box-sizing: border-box;
+}
+.skill-icon {
+  width: 40px;
+}
+.skill-section {
+  display: flex;
+  margin-top: 50px;
+}
+
+.services {
+  padding: 60px 0;
+  text-align: center;
+  background-color: #e6eced50;
+  margin-top: 50px;
+}
+.service-card {
+  padding: 25px;
+  border: 1px solid #ddd;
+  margin-top: 30px;
+}
+.service-icon {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.text-cyan {
+  color: #17a2b8;
+}
+.text-muted-blue {
+  color: #64778d;
+}
+.bg-light {
+  background-color: #f8f9fa;
+  border: none;
+  border-radius: 4px;
+}
+.edu-row {
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+.no-border {
+  border: none;
+  box-shadow: none;
+}
+.text-muted-dark {
+  color: rgb(48, 62, 103);
+  margin-left: 250px;
+  font-size: 24px;
+  line-height: 36px;
+  margin-top: 10px;
+}
+
+.carousel-section {
+  margin-top: 100px;
+}
+
+.carousel-item img {
+  height: 500px; /* Adjust this height to your preference */
+  object-fit: cover;
+  width: 100%;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 8px;
+  bottom: 30px;
+}
+
+.carousel-caption {
+  display: block !important;
+  font-size: 0.9rem;
+}
+.carousel-item img {
+  height: 300px;
+  width: 800px;
+  margin-left: 350px;
+}
+
+.bg-light-blue {
+  background-color: #f8fbff;
+}
+
+.sub-wrapper input {
+  border: #065ef6;
+}
+.sub-wrapper input:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.btn-navy {
+  background-color: #065ef6;
+  color: #0bd11c;
+  border-radius: 6px;
+  padding: 12px 24px;
+  height: 50px;
+}
+.btn-navy:hover {
+  color: #1f0cc7;
+  opacity: 0.9;
+}
+
+.newsletter-section {
+  margin-top: 150px;
+}
+
+.card-sections {
+  margin-top: 100px;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Add a soft hover effect to make it interactive */
+.card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  border: 1px solid #eee;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  z-index: 1; /* Keeps the shadow above neighboring cards */
+}
+.blog-section {
+  padding: 80px 0;
+  text-align: center;
+}
+.blog-label {
+  display: inline-block;
+  padding: 6px 18px;
+  background: #dff0d8;
+  color: #3c763d;
+  border-radius: 20px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+.blog-section > h1 {
+  font-size: 48px;
+  color: #1f3c5b;
+  margin-bottom: 25px;
+}
+.blog-section > p {
+  font-size: 20px;
+  color: #2c3e50;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.accordion-button::after
+{
+  display: none;
+}
+.accordion-button.collapsed::before,
+.accordion-button::before
+{
+  content: "+";
+  color: var(--primary-color);
+  font-size: 25px;
+  display: inline-block;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.accordion-button::before
+{
+  content: "-";
+}
+.accordion-button:focus
+{
+  box-shadow: none;
+  border: none;
+}
+.accordion-button:not(.collapsed)
+{
+  background: transparent;
+}
+.accordion-item
+{
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.1) !important;
+}
